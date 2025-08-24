@@ -1,1 +1,1 @@
-Simple GMOD lua executor, hooks lua_gettop which is a commonly called function in lua environments which we utilize to gain access to the lua state to run scripts
+A lightweight Lua executor for Garry's Mod that operates by hooking lua_gettop. Targeting this frequently-called function provides a persistent and reliable bootstrap into the game's lua_State, enabling the execution of custom scripts.
